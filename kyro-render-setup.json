@@ -1,0 +1,100 @@
+{
+  "version": 1,
+  "options": [
+    {
+      "side": "Top",
+      "rotation": [
+        -24,
+        0,
+        13
+      ],
+      "perspective": false,
+      "width": 1800,
+      "height": 1100,
+      "labels": true,
+      "spacing": 1.2,
+      "stackup_colors": true,
+      "mode": "Showcase",
+      "backdrop": "Warm Ivory",
+      "lighting": "Softbox",
+      "title": "Kyro",
+      "subtitle": "nRF52840  /  Sharp Memory LCD  /  18 × 49 mm",
+      "quality": "basic"
+    },
+    {
+      "side": "Top",
+      "rotation": [
+        -32,
+        0,
+        33
+      ],
+      "perspective": false,
+      "width": 1800,
+      "height": 1300,
+      "labels": true,
+      "spacing": 1.2,
+      "stackup_colors": true,
+      "mode": "Studio",
+      "backdrop": "Warm Ivory",
+      "lighting": "Softbox",
+      "title": "Kyro",
+      "subtitle": "nRF52840  /  18 × 49 mm"
+    },
+    {
+      "side": "Top",
+      "rotation": [
+        -49,
+        0,
+        34
+      ],
+      "perspective": false,
+      "width": 1800,
+      "height": 1300,
+      "labels": true,
+      "spacing": 1.2,
+      "stackup_colors": true,
+      "mode": "Exploded 3D",
+      "backdrop": "Graphite",
+      "lighting": "Cinematic",
+      "title": "Kyro",
+      "subtitle": "Display assembly  /  Exploded view"
+    },
+    {
+      "side": "Top",
+      "rotation": [
+        -32,
+        0,
+        33
+      ],
+      "perspective": false,
+      "width": 1800,
+      "height": 1300,
+      "labels": true,
+      "spacing": 1.2,
+      "stackup_colors": true,
+      "mode": "Layer Stack",
+      "backdrop": "KiCad theme",
+      "lighting": "Softbox",
+      "title": "Kyro",
+      "subtitle": "4-layer PCB  /  Arcana palette"
+    }
+  ],
+  "ratio": [
+    2,
+    1,
+    1,
+    1
+  ],
+  "resolution": 1,
+  "parts": [
+    {
+      "path": "../../libs/kyro.3dshapes/Sharp_LS011B7DH03_Assembly.wrl",
+      "x": 0,
+      "y": 0,
+      "z": 19,
+      "assembled_z": 0,
+      "rotation": 0
+    }
+  ],
+  "lifts": {}
+}
